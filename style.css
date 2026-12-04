@@ -1,0 +1,205 @@
+* {
+  box-sizing: border-box; 
+}
+
+html{
+    margin:0%;
+    background-color:white;
+    color:black;
+    font-family: "helvetica-neue-lt-pro", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    margin: 0 auto;
+    font-size: 20pt;
+}
+
+h1{
+    font-family: "helvetica-neue-lt-pro", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    font-size: 45pt;
+    text-transform: uppercase; 
+    margin:0px;
+}
+
+h2{
+    font-family: "helvetica-neue-lt-pro", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 32pt;
+    margin:5px 55px 10px 55px;
+}
+
+h3{
+    font-family: "helvetica-neue-lt-pro", sans-serif;
+    font-weight:400;
+    font-style: normal;
+    font-size: 25pt;
+    margin: 80px 30px;
+}
+
+h4{
+    font-family: "helvetica-neue-lt-pro", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20pt;
+    margin: 10px 0px; 
+}
+
+.titletext{
+    color:black;
+    font-family: "helvetica-neue-lt-pro", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 35pt;
+    margin:0px;
+    text-decoration: none;
+}
+
+h6{
+    color:black;
+    font-family: "helvetica-neue-lt-pro", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 20pt;
+    margin:15px 0px 45px 0px;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    white-space: nowrap;
+}
+
+h7{
+    font-family: "helvetica-neue-lt-pro", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 19pt;
+}
+
+h8{
+    display:block;
+    overflow-wrap: break-word;
+    font-family: "helvetica-neue-lt-pro", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+    font-size: 19pt;
+}
+
+.description{
+    display: flex;
+    align-items:flex-start;
+    justify-content: space-between;
+    gap:150px;
+    margin: 80px 0px 80px 0px;
+}
+
+.title{
+    display: block;
+    align-items: left;
+    margin: 0px 0px 0px 50px;
+}
+
+.artworktext{
+    display: block;
+    align-items: left;
+    margin: 0px 50px;
+}
+
+.project{
+    display: flex;
+    align-items:flex-start;
+    margin: 80px 0px 80px 0px;
+}
+
+.artworkdescription{
+    display: block;
+    align-items: left;
+    margin: 50px 0px 0px 50px;
+}
+.buttons{
+    color:black;
+    font-family: "helvetica-neue-lt-pro", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    text-decoration: none;  
+    font-size: 23pt;
+    border: 2px solid;
+    border-color: black;
+    border-radius:35px;
+    padding:7px 17px;
+    margin:10px;
+}
+
+nav{
+    display: flex;
+    align-items: right;
+    justify-content: flex-end;
+}
+
+.toprow{
+    display: flex;
+    align-items:flex-start;
+    justify-content: space-between;
+    margin: 0px 50px 0px 50px;
+}
+
+.mainproject {
+    display: flex;
+    margin: 10px 0px 20px 0px;
+}
+
+.fixed {
+    position: sticky;
+    top: 0px;
+    z-index: 1000; 
+    padding:20px 0px 10px 0px;
+    background-color:white;
+}
+
+.unfixed {
+    padding:20px 0px 10px 0px;
+}
+
+.projectlist{
+    display:flex;
+    align-items:center;
+    justify-content: space-between;
+    margin: 30px 45px;
+}
+
+.projectbox{
+    display: block;
+    align-items: left;
+}
+
+.projectbox2{
+    display: block;
+    align-items: left;
+    margin-right: 100px;
+}
+
+.projectlist2{
+    display:flex;
+    justify-content: flex-start;
+    margin: 30px 45px;
+}
+
+footer{
+    font-family: "helvetica-neue-lt-pro", sans-serif;
+    font-weight: 300;
+    font-style: normal;
+    font-size: 20pt;
+    margin: 0px 50px;
+}
+
+.list{
+  list-style-type: none;
+  padding-left: 0; 
+}
+
+figcaption{
+    font-size: 17pt;
+}
+
+figure{
+    margin:0px 0px 0px 50px;
+}

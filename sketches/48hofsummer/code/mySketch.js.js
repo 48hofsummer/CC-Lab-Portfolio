@@ -22,6 +22,7 @@ const STYLE = {
 };
 async function setup() {
 	createCanvas(1280, 720);
+  canvas.parent("sketch-holder");
 	textAlign(CENTER, CENTER);
 	noStroke();
 

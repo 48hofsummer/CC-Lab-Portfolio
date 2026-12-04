@@ -203,3 +203,10 @@ figcaption{
 figure{
     margin:0px 0px 0px 50px;
 }
+
+#sketch-holder canvas {
+  max-width: 100%;          /* never wider than the column */
+  height: auto !important;  /* p5 writes the height into a style="" attribute; this overrides it */
+  display: block;
+  margin: 1rem auto;
+}

@@ -21,7 +21,7 @@ const STYLE = {
   body:  { size: 14, style: "normal", y: 430, leading: 17 }      // paragraph
 };
 async function setup() {
-	createCanvas(1280, 720);
+	let canvas = createCanvas(1280, 720);
   canvas.parent("sketch-holder");
 	textAlign(CENTER, CENTER);
 	noStroke();

@@ -62,6 +62,20 @@ h2{
     text-decoration: none;
 }
 
+h9{
+    color:black;
+    font-family: "helvetica-neue-lt-pro", sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    font-size: 30pt;
+    margin:0px;
+    text-decoration: none;
+}
+
+.reflection{
+    text-align:left;
+}
+
 h6{
     color:black;
     font-family: "helvetica-neue-lt-pro", sans-serif;
@@ -118,6 +132,14 @@ h8{
     display: flex;
     align-items:flex-start;
     margin: 80px 0px 80px 0px;
+}
+
+.bio{
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+    gap: 70px;
+    margin: 40px 50px 0px 50px;
 }
 
 .artworkdescription{

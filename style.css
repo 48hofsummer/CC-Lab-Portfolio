@@ -203,8 +203,9 @@ footer{
     font-family: "helvetica-neue-lt-pro", sans-serif;
     font-weight: 300;
     font-style: normal;
-    font-size: 17pt;
+    font-size: 16pt;
     margin: 0px 50px;
+    color:grey;
 }
 
 .list{

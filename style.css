@@ -194,8 +194,42 @@ footer{
 }
 
 .list{
-  list-style-type: none;
-  padding-left: 0; 
+  color: black;
+  text-decoration: none;
+}
+
+.listcolumn{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    margin-left: 50px;
+}
+
+.listcolumn2{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    margin-left: 200px;
+}
+
+.listcolumn3{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+    margin-left: 500px;
+}
+
+.listcolumn a:hover{
+    text-decoration: underline
+}
+.listcolumn2 a:hover{
+    text-decoration: underline
+}
+.listcolumn3 a:hover{
+    text-decoration: underline
 }
 
 figcaption{
@@ -211,4 +245,10 @@ figure{
   height: auto !important;  /* p5 writes the height into a style="" attribute; this overrides it */
   display: block;
   margin: 1rem auto;
+}
+
+.footertext{
+    display: flex;
+    margin-top: 80px;
+    margin-bottom: 50px;
 }
